@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root{font-family:"DM Sans",sans-serif;color:#f5f7f4;background:#101712;font-synthesis:none;text-rendering:optimizeLegibility;font-smooth:always;font-weight:400;--muted:#87928a;--line:#263129;--lime:#c8f169;--panel:#17211a}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px;background:radial-gradient(ellipse at 50% -23%,#263d2b 0,transparent 52%),#101712}
+button,input{font:inherit}
+button{cursor:pointer}
+a{color:inherit;text-decoration:none}
+.app-shell{max-width:1180px;margin:auto;padding:0 36px}
+.topbar{height:78px;border-bottom:1px solid #29332c;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font:700 14px "Space Grotesk",sans-serif;letter-spacing:1.6px}
+.brand b{color:var(--lime);font-size:10px;margin-left:4px}
+.brand-mark{display:grid;place-items:center;width:34px;height:34px;background:var(--lime);color:#152018;font:700 20px "Space Grotesk";border-radius:10px;transform:rotate(-4deg)}
+.header-actions{display:flex;align-items:center;gap:20px}
+.live-pill,.live-tag{display:flex;align-items:center;gap:8px;color:#dcf2c4;font:500 10px "DM Mono",monospace;letter-spacing:1px}
+.live-pill i,.live-tag i,.footer-status i{width:7px;height:7px;background:#a6e26e;border-radius:50%;box-shadow:0 0 10px #8cd656}
+.login-button,.quiet-button{background:transparent;border:1px solid #425047;color:#e3e9e3;border-radius:7px;padding:9px 15px;font-size:12px}
+.hero{padding:42px 0 25px}
+.eyebrow,.section-kicker{font:500 10px "DM Mono",monospace;letter-spacing:1.5px;color:#a8b2aa}
+.live-pulse{display:inline-block;width:7px;height:7px;background:#b8ee72;border-radius:50%;margin-right:7px}
+.divider{color:#59645b;padding:0 8px}
+.scoreboard{display:grid;grid-template-columns:1fr 1.1fr 1fr;align-items:center;padding:30px 8% 25px}
+.team{display:flex;align-items:center;gap:14px}.team-away{justify-content:flex-end;text-align:right}
+.team h2{font:600 16px "Space Grotesk";margin:0 0 5px}.team p{margin:0;color:#829087;font:11px "DM Mono";letter-spacing:1.2px}
+.team-emblem{display:grid;place-items:center;width:54px;height:54px;border-radius:16px;font:700 15px "Space Grotesk";letter-spacing:-.4px}
+.team-emblem.blue{background:linear-gradient(145deg,#4165b5,#263d75);color:#dbe4ff}.team-emblem.orange{background:linear-gradient(145deg,#dc8445,#874427);color:#fff0df}
+.score-main{text-align:center}.runs{font:600 58px "Space Grotesk";letter-spacing:-3px;line-height:1}.runs span{font-size:34px;color:#c4cec4;letter-spacing:-1px}
+.overs{font:500 13px "DM Mono";color:#d4ded4;margin-top:8px}.overs span{color:#88948a;font-size:10px;letter-spacing:1px;margin-left:3px}
+.run-rate{margin-top:13px;font:10px "DM Mono";letter-spacing:1px;color:#9da99e}.run-rate b{color:#d9e8d1;margin-left:5px}
+.match-meta{display:flex;justify-content:space-between;border-top:1px solid #29332c;padding:15px 3px 0;color:#99a59b;font:11px "DM Mono"}
+.live-dot{display:inline-block;background:#b8ee72;width:6px;height:6px;border-radius:50%;margin-right:7px}
+.tabs{height:50px;border-bottom:1px solid #29332c;display:flex;gap:34px;align-items:stretch}
+.tabs a{display:flex;align-items:center;color:#8b978d;font-size:12px;position:relative}.tabs a.active{color:var(--lime)}.tabs a.active:after{content:"";position:absolute;bottom:-1px;height:2px;background:var(--lime);left:0;right:0}
+.content-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,.9fr);gap:20px;padding-top:22px}
+.main-column,.side-column{display:flex;flex-direction:column;gap:18px}
+.card{background:linear-gradient(145deg,#19231c,#151e18);border:1px solid #2a362d;border-radius:12px}
+.feed-card{min-height:388px;padding:21px 23px}
+.section-heading{display:flex;align-items:center;justify-content:space-between}.section-heading h2,.chat-heading h2,.ask-card h2{font:600 18px "Space Grotesk";margin:5px 0 0}
+.live-tag{color:#b9e89b}
+.ball-list{margin-top:18px;max-height:335px;overflow-y:auto;overscroll-behavior:contain;scrollbar-color:#58694f #17211a;scrollbar-width:thin}.ball-list::-webkit-scrollbar{width:7px}.ball-list::-webkit-scrollbar-track{background:#17211a}.ball-list::-webkit-scrollbar-thumb{background:#58694f;border-radius:8px}.ball-row{min-height:67px;border-top:1px solid #29332c;display:grid;grid-template-columns:42px 34px 1fr auto;align-items:center;gap:12px}
+.ball-number{font:11px "DM Mono";color:#839086}.ball-result{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#29352b;color:#e5eee3;font:600 12px "DM Mono"}
+.ball-result.boundary{background:#d6ee87;color:#1b281b}.ball-result.wicket{background:#f07c66;color:#291a19}
+.ball-copy{display:flex;flex-direction:column;gap:5px}.ball-copy b{font-size:12px;font-weight:500}.ball-copy span,.seq-label{font:10px "DM Mono";color:#859187}.seq-label{font-size:9px}
+.empty-state{color:#8f9b91;font-size:12px;line-height:1.6;padding:14px 0}
+.ask-card{display:flex;gap:16px;padding:22px}.ask-icon{width:36px;height:36px;flex-shrink:0;border-radius:10px;background:#2e3e29;color:#d0f18b;display:grid;place-items:center;font-size:20px}
+.ask-content{flex:1}.ask-card h2{margin-top:5px}.ask-card p{color:#909b91;font-size:12px;margin:6px 0 14px}
+.ask-form,.chat-form{display:flex;background:#111a14;border:1px solid #344136;border-radius:7px;overflow:hidden}.ask-form input,.chat-form input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:#f5f7f4;padding:12px;font-size:12px}.ask-form button,.chat-form button{width:42px;border:0;background:var(--lime);color:#152018;font-size:19px}
+.ask-card .answer{color:#d6e8cd;margin:11px 0 0;font-size:12px}
+.predict-card,.leaderboard-card{padding:20px 21px}.predict-icon,.trophy{color:#c7e989;font-size:20px}.muted{color:#96a197;font-size:12px;margin:11px 0 14px}
+.bucket-options{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.bucket-options label{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;padding:12px 4px 10px;background:#111a14;border:1px solid #344036;border-radius:7px;cursor:pointer}
+.bucket-options label.selected{border-color:#a9d568;background:#263423}.bucket-options input{position:absolute;opacity:0}.bucket-options span{font:600 16px "Space Grotesk"}.bucket-options small{font:8px "DM Mono";color:#8c998d;letter-spacing:.8px}
+.primary-button{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:12px;background:var(--lime);border:0;border-radius:7px;color:#1b261a;padding:12px 14px;font-weight:700;font-size:12px}
+.primary-button span{font-size:18px}.prediction-note{display:flex;flex-direction:column;gap:8px;padding-top:13px;color:#93a095;font:9px "DM Mono"}.prediction-note span{color:#69766b}
+.leaderboard-card{min-height:193px}.leader-list{list-style:none;padding:0;margin:17px 0 0}.leader-list li{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid #29332c;font-size:11px}.rank{font:10px "DM Mono";color:#829087;width:18px}.rank-1{color:#e5c76e}.fan-avatar{width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:#334936;color:#d5f09b;font:600 11px "Space Grotesk"}.leader-list li b{font-weight:500;flex:1}.points{font:600 12px "DM Mono";color:#d8ed9c}.points small{font-size:9px;color:#879385}
+.chat-card{margin-top:20px;padding:20px 23px}.chat-heading{display:flex;justify-content:space-between;align-items:center}.chat-heading h2{display:flex;align-items:center;gap:9px}.fan-count{font:9px "DM Mono";color:#98a399}.chat-lock{font:9px "DM Mono";color:#8b988d}.chat-messages{height:120px;overflow:auto;padding:8px 0}.chat-messages p{display:flex;gap:10px;align-items:baseline;font-size:11px;margin:8px 0}.chat-messages p b{color:#c6e691;font-size:10px}.chat-messages p span{color:#d8ded8}.chat-form{margin-top:4px}.chat-form button:disabled{opacity:.5;cursor:not-allowed}.notice{font-size:11px;color:#d8e9ae;margin:10px 0 0}
+footer{height:75px;display:flex;align-items:center;gap:10px;color:#869187;font-size:10px}footer b{color:#d4dfd5}.brand-mark.small{width:23px;height:23px;border-radius:7px;font-size:13px}.footer-status{display:flex;align-items:center;gap:7px;margin-left:auto;font:9px "DM Mono";letter-spacing:.7px;color:#a1b29d}
+.connection-banner{margin-top:14px;color:#f0c77c;font-size:11px}.loading-score{font-size:12px;color:#adb8ad;padding:12px}
+.modal-backdrop{position:fixed;inset:0;background:#050906c9;display:grid;place-items:center;padding:18px;z-index:5}.auth-modal{width:min(420px,100%);background:#19231c;border:1px solid #354339;border-radius:13px;padding:28px;position:relative;box-shadow:0 24px 80px #0008}.auth-modal h2{font:600 22px "Space Grotesk";margin:8px 0 22px}.modal-close{position:absolute;right:16px;top:14px;background:none;border:0;color:#aeb8af;font-size:24px}.auth-modal form{display:flex;flex-direction:column;gap:14px}.auth-modal label{display:flex;flex-direction:column;gap:6px;color:#aab5aa;font-size:11px}.auth-modal input{background:#111a14;border:1px solid #344136;border-radius:6px;color:#f5f7f4;padding:11px;outline:none}.switch-auth{margin-top:16px;border:0;background:none;color:#c9eb91;font-size:11px;padding:4px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:760px){.app-shell{padding:0 17px}.topbar{height:65px}.header-actions{gap:10px}.live-pill{font-size:9px}.quiet-button{font-size:10px;padding:8px}.scoreboard{grid-template-columns:1fr auto 1fr;padding:25px 0 20px;gap:6px}.team{gap:8px}.team h2{font-size:11px}.team p{font-size:9px}.team-emblem{width:39px;height:39px;border-radius:12px;font-size:11px}.runs{font-size:45px}.runs span{font-size:27px}.score-main{min-width:100px}.match-meta{font-size:9px;gap:8px}.tabs{gap:24px;overflow:auto}.tabs a{font-size:11px;white-space:nowrap}.content-grid{grid-template-columns:1fr;gap:15px;padding-top:15px}.main-column,.side-column{gap:15px}.feed-card{padding:17px 15px;min-height:auto}.ball-row{grid-template-columns:34px 30px 1fr;gap:8px}.seq-label{display:none}.ask-card{padding:18px 15px}.predict-card,.leaderboard-card{padding:17px 15px}.chat-card{padding:17px 15px}.chat-lock{max-width:125px;text-align:right;line-height:1.5}.footer-status{font-size:8px}footer{font-size:9px}}
+@media(max-width:390px){.brand{font-size:11px;letter-spacing:1px}.brand-mark{width:30px;height:30px}.live-pill{display:none}.scoreboard{padding-left:0;padding-right:0}.team h2{font-size:10px}.team-emblem{width:34px;height:34px}.runs{font-size:40px}.score-main{min-width:90px}}

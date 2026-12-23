@@ -2,6 +2,10 @@
 
 A mobile-first live cricket centre built with React, Express, PostgreSQL, Socket.IO, and optional Redis pub/sub.
 
+## Live demo
+
+Try Krikbuzz Live: https://accio-job-seven.vercel.app
+
 ## Run locally
 
 1. Copy `.env.example` to `.env`. Set a unique `JWT_SECRET` and a private admin password.
